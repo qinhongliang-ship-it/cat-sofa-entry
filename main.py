@@ -1,4 +1,8 @@
-"""Copy the prepared cat image to /output/entry.png for the judge."""
+"""Copy the prepared cat image to /output/entry.png for the judge.
+
+The image is a 1024x1024 JPEG: an innocent golden kitten beside a torn
+sofa armrest, stuffing still stuck to its paw.
+"""
 
 import os
 import shutil
